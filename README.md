@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a Software Engineer with a strong focus on backend and distributed systems, passionate about building scalable, secure, and high-performance applications. I enjoy working with Java, Python, AWS, and data-processing frameworks to design reliable systems end to end. I’ve worked on cloud-native microservices, ETL pipelines, authentication systems, and performance optimizations in production environments.<br><br>Beyond work, I enjoy problem-solving through coding challenges and love drawing in my free time, it helps me stay creative and balanced. I’m always eager to learn new technologies and improve how systems are designed and built.
+I’m a Software Engineer with a strong focus on backend and distributed systems, passionate about building scalable, secure, and high-performance applications. I enjoy working with Java, Python, Spring boot, Flask, AWS, and data-processing frameworks to design reliable systems end to end. I’ve worked on cloud-native microservices, ETL pipelines, authentication systems, and performance optimizations in production environments.<br><br>Beyond work, I enjoy problem-solving through coding challenges and love drawing in my free time, it helps me stay creative and balanced. I’m always eager to learn new technologies and improve how systems are designed and built.
 
 
 ## 🌐 Socials:
